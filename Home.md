@@ -1,6 +1,9 @@
                                             Advanced Software Engineering
                                                      Lab-9
 
+                                                                                             Name: Harish Kolla
+                                                                                             Class Id: 44
+
 **Node.js Framework Application**
 
 **Objective:** The main aim is to create a mashup application using node.js express framework application. Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient. Node.js package ecosystem, npm, is the largest ecosystem of open source libraries in the world.
@@ -40,7 +43,7 @@
 
 **Sentiment Analysis:** sentiment analysis aims to determine the attitude of a speaker, writer, or other subject with respect to some topic or the overall contextual polarity or emotional reaction to a document, interaction, or event. The attitude may be a judgment or evaluation (see appraisal theory), affective state (that is to say, the emotional state of the author or speaker), or the intended emotional communication (that is to say, the emotional effect intended by the author or interlocutor). 
 
-On clicking the text which is translated to italian it displays the results of the sentiment of the phrase.
+On clicking the text which is translated to italian it displays the results of the sentiment and score of the phrase.
 
 ![](https://github.com/HarishKolla533/ASE-Lab-9/blob/master/Documentation/Screenshots/sentiment%201%20output.PNG)
 
